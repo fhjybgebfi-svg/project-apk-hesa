@@ -1,0 +1,1 @@
+# Kosong untuk v1 — minify dimatikan di release.
